@@ -348,7 +348,7 @@ impl<'js> Module<'js, Declared> {
                 ctx.as_ptr(),
                 bytes.as_ptr(),
                 bytes.len() as _,
-                (qjs::JS_READ_OBJ_BYTECODE | qjs::JS_READ_OBJ_ROM_DATA) as i32,
+                qjs::JS_READ_OBJ_BYTECODE as i32,
             )
         };
         let module = ctx.handle_exception(module)?;
